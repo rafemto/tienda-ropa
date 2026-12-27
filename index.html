@@ -232,6 +232,50 @@
     .head-btn .lbl{display:none}
   }
 </style>
+
+<style id="vestia-fix">
+:root{--nav:#111111;--nav2:#2b2b2b;--accent:#e67e22;--accent2:#f39c4a;--bg:#e8e8e8;--card:#ffffff;--ink:#161616;--muted:#5f5f5f;--link:#8a5a33;--link-hover:#d35400;--green:#3d7a4a;--red:#b03a2e;--border:#cfcfcf}
+*{min-width:0}html,body{width:100%;max-width:100%;overflow-x:hidden}
+header.top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:12px 16px}
+.logo{padding:0}.deliver{display:none}
+.searchbar{width:100%;min-width:0}
+.head-actions{display:flex;align-items:center;gap:8px;margin:0;flex-wrap:nowrap}
+.head-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 11px;border:1px solid #444;border-radius:10px;background:#222;white-space:nowrap}
+.head-btn b{display:inline;font-size:14px}.head-btn .lbl{display:inline}
+.head-btn .count{position:static;flex:0 0 auto;margin-left:2px;background:var(--accent);color:#fff;min-width:22px;height:22px}
+.lang-switch{display:inline-flex;align-items:center;gap:6px;background:#222;border:1px solid #444;border-radius:10px;padding:6px 8px;color:#fff;font-size:13px;font-weight:700}
+.lang-switch select{background:#fff;color:#111;border:0;border-radius:7px;padding:6px;font-weight:700}
+nav.sub{background:#333}
+.hero{background:linear-gradient(110deg,#111 0%,#333 55%,#6b4a2f 100%)}
+.hero h1 em{color:var(--accent2)}
+.hero .cta,.add-btn,.checkout-btn,.btn-primary,.empty button{background:#8a5a33!important;border-color:#6f4525!important;color:#fff!important}
+.hero .cta:hover,.add-btn:hover,.checkout-btn:hover,.btn-primary:hover{background:#744a29!important}
+.buy-btn{background:var(--accent)!important;border-color:#c96a12!important;color:#fff!important}
+.searchbar button{background:var(--accent);color:#fff}.searchbar button:hover{background:#d35400}
+.promo-row{margin:18px 0}
+.results-head{gap:10px}.results-head .count-text{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+#activeChips{display:inline-flex;gap:6px;flex-wrap:wrap;align-items:center}
+.card-actions{flex-wrap:wrap}.add-btn{flex:1 1 150px}.buy-btn{flex:1 1 110px}
+.badge{background:var(--accent)}.badge.hot{background:#8a5a33}.badge.new{background:#555}
+.stars{color:var(--accent)}
+footer{background:#222}.foot-bottom{background:#111}.back-top{background:#444}
+@media(max-width:900px){
+ header.top{grid-template-columns:1fr auto;grid-template-areas:"logo actions" "search search";padding:12px}
+ .logo{grid-area:logo}.head-actions{grid-area:actions}.searchbar{grid-area:search;flex:none}
+ .hero-inner{padding:34px 18px 44px}.hero-art{display:none}
+ .wrap{padding:0 12px 42px}.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+ .results-head{align-items:flex-start}.sort-label{width:100%}
+}
+@media(max-width:520px){
+ .logo{font-size:22px}.logo small{letter-spacing:1.6px}
+ .head-btn{padding:7px 8px}.head-btn .lbl{display:none}.head-btn b{font-size:13px}
+ .lang-switch{padding:5px}.lang-switch span{display:none}
+ .searchbar select{max-width:92px}.grid{grid-template-columns:1fr 1fr}
+ .card-body{padding:12px}.card-actions{flex-direction:column}.add-btn,.buy-btn{width:100%;flex:none}
+ .promo-row{grid-template-columns:1fr}
+}
+@media(max-width:360px){.grid{grid-template-columns:1fr}.head-btn b{display:none}}
+</style>
 </head>
 <body>
 
@@ -895,6 +939,38 @@ $("#backTop").addEventListener("click", () => window.scrollTo({ top:0, behavior:
 /* ================= Inicio ================= */
 refresh();
 renderCart();
+</script>
+
+<script id="lang-switch-script">
+(function(){
+ const KEY="vestia-lang";
+ const DICT={"Tienda de ropa": "Clothing store", "Enviar a": "Deliver to", "Tu ciudad": "Your city", "Buscar camisetas, vestidos, chaquetas…": "Search tees, dresses, jackets…", "Tus": "Your", "Favoritos": "Favorites", "Carrito": "Cart", "Nueva temporada,": "New season,", "precios que sí": "prices you can", "se pueden pagar": "actually afford", "Camisetas, sudaderas, pantalones, vestidos y chaquetas para todos los días. Filtra por talla y precio, guarda tus favoritos y arma el carrito en minutos.": "Tees, hoodies, pants, dresses and jackets for every day. Filter by size and price, save favorites and build your cart in minutes.", "Ver ofertas de hoy": "See today's deals", "Envío gratis desde": "Free shipping from", "Devolución en 30 días": "30-day returns", "Hasta": "Up to", "esta semana": "this week", "Oferta del día": "Deal of the day", "en chaquetas": "on jackets", "Precios rebajados solo hasta agotar existencias.": "Reduced prices while stock lasts.", "Ver chaquetas": "See jackets", "Envío gratis": "Free shipping", "desde $35 de compra": "on orders over $35", "El carrito te avisa cuánto te falta para el envío gratis.": "Your cart shows how much is left for free shipping.", "Revisar mi carrito": "Review my cart", "Lo más vendido": "Best sellers", "promedio de la tienda": "store average", "Ordena por valoración y mira primero lo que mejor sale.": "Sort by rating and see the best first.", "Ver mejor valorados": "See top rated", "Todas las tallas": "All sizes", "en casi todo": "in almost everything", "Filtra por tu talla y olvídate de ver lo que no te queda.": "Filter by your size and skip what doesn't fit.", "Filtrar por talla": "Filter by size", "Filtrar resultados": "Filter results", "Categoría": "Category", "Talla": "Size", "Precio máximo": "Max price", "Extras": "Extras", "Solo ofertas": "Deals only", "Solo mis favoritos": "My favorites only", "Valoración": "Rating", "o más": "or more", "Limpiar todos los filtros": "Clear all filters", "Filtros": "Filters", "Ordenar por:": "Sort by:", "Destacados": "Featured", "Precio: de menor a mayor": "Price: low to high", "Precio: de mayor a menor": "Price: high to low", "Mejor valorados": "Top rated", "Mayor descuento": "Biggest discount", "Nombre": "Name", "No encontramos prendas con esos filtros": "No items match those filters", "Prueba con otra talla, sube el precio máximo o limpia la búsqueda.": "Try another size, raise the max price or clear the search.", "Limpiar filtros": "Clear filters", "Volver arriba": "Back to top", "Ropa cómoda para todos los días, con tallas reales y precios claros. Tu carrito y tus favoritos se guardan en este navegador.": "Comfortable everyday clothing, real sizes and clear prices. Your cart and favorites are saved in this browser.", "Comprar": "Shop", "Ayuda": "Help", "Envíos y entrega": "Shipping & delivery", "Devoluciones": "Returns", "Guía de tallas": "Size guide", "Tu cuenta": "Your account", "Mis favoritos": "My favorites", "Mi carrito": "My cart", "Privacidad": "Privacy", "tienda de ropa. Precios en USD. El pago de esta página es una demostración: no se cobra nada.": "clothing store. Prices in USD. Checkout on this page is a demo: nothing is charged.", "Tu carrito": "Your cart", "Proceder al pago": "Proceed to checkout", "Confirmar pedido": "Confirm order", "Todo": "All", "Camisetas": "T-shirts", "Sudaderas": "Hoodies & sweaters", "Pantalones": "Pants", "Vestidos": "Dresses", "Chaquetas": "Jackets", "Más vendido": "Best seller", "Nuevo": "New", "Añadir al carrito": "Add to cart", "Comprar ya": "Buy now", "prendas": "items", "prenda": "item", "en la tienda": "in the store", "Sin resultados": "No results", "Envío GRATIS": "FREE shipping", "Envío gratis desde $35": "Free shipping over $35", "Camiseta básica de algodón orgánico": "Organic cotton basic tee", "Camiseta gráfica atardecer retro": "Retro sunset graphic tee", "Polo piqué clásico manga corta": "Classic short-sleeve piqué polo", "Sudadera con capucha y bolsillo": "Hoodie with pocket", "Sudadera cuello redondo oversize": "Oversize crewneck sweatshirt", "Suéter de punto trenzado": "Cable-knit sweater", "Jean slim fit lavado oscuro": "Slim-fit dark-wash jeans", "Pantalón chino de vestir": "Dress chino pants", "Short de mezclilla tiro alto": "High-rise denim shorts", "Vestido floral midi de verano": "Summer floral midi dress", "Vestido negro elegante de noche": "Elegant black evening dress", "Vestido camisero a rayas": "Striped shirt dress", "Chaqueta de mezclilla clásica": "Classic denim jacket", "Chaqueta impermeable con capucha": "Waterproof hooded jacket", "Abrigo largo de paño": "Long wool coat", "Falda plisada satinada": "Satin pleated skirt", "Camiseta sin mangas deportiva": "Sport tank top", "Pantalón deportivo jogger": "Sport jogger pants", "Ventas + Software": "Sales + Software", "Ventas y software": "Sales and software", "Servicios": "Services", "Proyectos": "Projects", "Proceso": "Process", "Contacto": "Contact", "Habilidades": "Skills", "Inicio": "Home", "Ver proyectos": "View projects", "Hablemos": "Let's talk", "Automatización": "Automation", "Aplicaciones": "Apps", "Clientes": "Clients", "Procesos": "Processes", "Contenido": "Content", "Traducción": "Translation", "Pedidos": "Orders", "Ventas": "Sales", "Ingresos": "Revenue", "Resumen": "Summary", "Exportar": "Export", "Buscar": "Search", "Estado": "Status", "Canal": "Channel", "Fecha": "Date", "Cliente": "Customer", "Total": "Total", "Tema": "Theme", "Claro": "Light", "Oscuro": "Dark", "Automatizaciones": "Automations", "Datos ficticios": "Sample data", "demostración": "demo"};
+ const saved=localStorage.getItem(KEY);
+ const nav=(navigator.language||'es').toLowerCase();
+ const lang=saved||(nav.startsWith('en')?'en':'es');
+ document.documentElement.lang=lang;
+ function addSelector(){
+   if(document.querySelector('.lang-switch'))return;
+   const host=document.querySelector('.head-actions,.nav-tools,.top-actions,header .wrap,header')||document.body;
+   const w=document.createElement('label');w.className='lang-switch';
+   w.innerHTML='<span>🌐</span><select aria-label="Language / Idioma"><option value="es">Español</option><option value="en">English</option></select>';
+   const sel=w.querySelector('select');sel.value=lang;
+   sel.addEventListener('change',()=>{localStorage.setItem(KEY,sel.value);location.reload();});
+   host.appendChild(w);
+ }
+ function translate(){
+   if(lang!=='en')return;
+   const pairs=Object.entries(DICT).sort((a,b)=>b[0].length-a[0].length);
+   const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+   const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+   nodes.forEach(n=>{let t=n.nodeValue;pairs.forEach(([es,en])=>{if(t.includes(es))t=t.split(es).join(en);});if(t!==n.nodeValue)n.nodeValue=t;});
+   document.querySelectorAll('[placeholder]').forEach(el=>{pairs.forEach(([es,en])=>{el.placeholder=el.placeholder.split(es).join(en);});});
+   document.title=document.title.split('Tienda de ropa').join('Clothing store').split('Ventas + Software').join('Sales + Software');
+ }
+ function run(){addSelector();translate();}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+ let timer;new MutationObserver(()=>{clearTimeout(timer);timer=setTimeout(translate,120);}).observe(document.documentElement,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>

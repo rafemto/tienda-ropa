@@ -7,11 +7,11 @@
 <meta name="description" content="VESTIA: camisetas, sudaderas, pantalones, vestidos y chaquetas. Busca, filtra por talla y precio, guarda favoritos y arma tu carrito.">
 <style>
   :root{
-    --nav:#131921; --nav2:#232f3e; --accent:#f08804; --accent2:#febd69;
-    --bg:#eaeded; --card:#ffffff; --ink:#0f1111; --muted:#565959;
-    --link:#007185; --link-hover:#c7511f; --green:#067d62; --red:#cc0c39;
-    --border:#d5d9d9; --radius:10px; --shadow:0 2px 8px rgba(15,17,17,.14);
-    --shadow-lg:0 12px 36px rgba(15,17,17,.28);
+    --nav:#111111; --nav2:#111111; --accent:#8a5a33; --accent2:#f97316;
+    --bg:#ffffff; --card:#ffffff; --ink:#111111; --muted:#6b7280;
+    --link:#111111; --link-hover:#8a5a33; --grey:#111111; --orange:#8a5a33;
+    --border:#f3f4f6; --radius:10px; --shadow:0 2px 8px rgba(17,17,17,.14);
+    --shadow-lg:0 12px 36px rgba(17,17,17,.28);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -22,40 +22,40 @@
   a:hover{color:var(--link-hover);text-decoration:underline}
 
   /* ---------- Header ---------- */
-  header.top{background:var(--nav);color:#fff;display:flex;align-items:center;gap:14px;padding:10px 18px;position:sticky;top:0;z-index:60;flex-wrap:wrap}
-  .logo{font-size:26px;font-weight:800;letter-spacing:.5px;color:#fff;white-space:nowrap;border:1px solid transparent;border-radius:4px;padding:4px 8px}
+  header.top{background:var(--nav);color:#ffffff;display:flex;align-items:center;gap:14px;padding:10px 18px;position:sticky;top:0;z-index:60;flex-wrap:wrap}
+  .logo{font-size:26px;font-weight:800;letter-spacing:.5px;color:#ffffff;white-space:nowrap;border:1px solid transparent;border-radius:4px;padding:4px 8px}
   .logo span{color:var(--accent2)}
-  .logo small{display:block;font-size:10px;font-weight:500;letter-spacing:2.5px;color:#ccc;text-transform:uppercase}
-  .deliver{font-size:12px;color:#ccc;line-height:1.25;white-space:nowrap;border:1px solid transparent;border-radius:4px;padding:5px 8px}
-  .deliver b{display:block;color:#fff;font-size:14px}
-  .searchbar{flex:1 1 320px;display:flex;height:44px;border-radius:6px;overflow:hidden;background:#fff;outline:3px solid transparent}
+  .logo small{display:block;font-size:10px;font-weight:500;letter-spacing:2.5px;color:#f3f4f6;text-transform:uppercase}
+  .deliver{font-size:12px;color:#f3f4f6;line-height:1.25;white-space:nowrap;border:1px solid transparent;border-radius:4px;padding:5px 8px}
+  .deliver b{display:block;color:#ffffff;font-size:14px}
+  .searchbar{flex:1 1 320px;display:flex;height:44px;border-radius:6px;overflow:hidden;background:#ffffff;outline:3px solid transparent}
   .searchbar:focus-within{outline-color:var(--accent)}
-  .searchbar select{border:0;background:#f3f3f3;color:#333;font-size:13px;padding:0 8px;max-width:132px;border-right:1px solid var(--border);cursor:pointer}
+  .searchbar select{border:0;background:#ffffff;color:#111111;font-size:13px;padding:0 8px;max-width:132px;border-right:1px solid var(--border);cursor:pointer}
   .searchbar input{flex:1;border:0;padding:0 14px;font-size:15px;min-width:0}
   .searchbar input:focus{outline:none}
-  .searchbar button{border:0;background:var(--accent2);width:52px;font-size:19px;color:#333}
+  .searchbar button{border:0;background:var(--accent2);width:52px;font-size:19px;color:#111111}
   .searchbar button:hover{background:var(--accent)}
   .head-actions{display:flex;align-items:center;gap:6px;margin-left:auto}
-  .head-btn{background:none;border:1px solid transparent;border-radius:4px;color:#fff;padding:6px 10px;font-size:12px;text-align:left;position:relative;line-height:1.25}
+  .head-btn{background:none;border:1px solid transparent;border-radius:4px;color:#ffffff;padding:6px 10px;font-size:12px;text-align:left;position:relative;line-height:1.25}
   .head-btn b{display:block;font-size:14px}
-  .head-btn:hover{border-color:#fff}
-  .head-btn .count{position:absolute;top:0;right:6px;background:var(--accent);color:#111;font-weight:800;font-size:12px;min-width:20px;height:20px;border-radius:999px;display:grid;place-items:center;padding:0 5px}
+  .head-btn:hover{border-color:#ffffff}
+  .head-btn .count{position:absolute;top:0;right:6px;background:var(--accent);color:#111111;font-weight:800;font-size:12px;min-width:20px;height:20px;border-radius:999px;display:grid;place-items:center;padding:0 5px}
   .head-btn.active{border-color:var(--accent2);color:var(--accent2)}
   .cart-icon{font-size:24px;line-height:1}
 
-  nav.sub{background:var(--nav2);color:#fff;display:flex;gap:4px;padding:6px 14px;overflow-x:auto;scrollbar-width:none}
+  nav.sub{background:var(--nav2);color:#ffffff;display:flex;gap:4px;padding:6px 14px;overflow-x:auto;scrollbar-width:none}
   nav.sub::-webkit-scrollbar{display:none}
-  nav.sub button{background:none;border:1px solid transparent;color:#fff;font-size:14px;padding:5px 10px;border-radius:4px;white-space:nowrap}
-  nav.sub button:hover{border-color:#fff}
+  nav.sub button{background:none;border:1px solid transparent;color:#ffffff;font-size:14px;padding:5px 10px;border-radius:4px;white-space:nowrap}
+  nav.sub button:hover{border-color:#ffffff}
   nav.sub button.active{background:rgba(255,255,255,.14);border-color:var(--accent2);color:var(--accent2);font-weight:700}
 
   /* ---------- Hero ---------- */
-  .hero{position:relative;overflow:hidden;background:linear-gradient(105deg,#131921 0%,#1d3a4a 45%,#0e6b6e 78%,#f08804 135%);color:#fff}
+  .hero{position:relative;overflow:hidden;background:linear-gradient(105deg,#111111 0%,#111111 45%,#111111 78%,#8a5a33 135%);color:#ffffff}
   .hero-inner{max-width:1440px;margin:0 auto;padding:44px 28px 74px;position:relative;z-index:2}
   .hero h1{font-size:clamp(28px,4.4vw,46px);line-height:1.12;max-width:640px}
   .hero h1 em{color:var(--accent2);font-style:normal}
-  .hero p{margin:12px 0 20px;color:#e6e6e6;max-width:540px;font-size:16px}
-  .hero .cta{background:var(--accent2);border:1px solid #fcd200;color:#111;font-weight:700;padding:11px 26px;border-radius:999px;font-size:15px;box-shadow:var(--shadow)}
+  .hero p{margin:12px 0 20px;color:#f3f4f6;max-width:540px;font-size:16px}
+  .hero .cta{background:var(--accent2);border:1px solid #6b7280;color:#111111;font-weight:700;padding:11px 26px;border-radius:999px;font-size:15px;box-shadow:var(--shadow)}
   .hero .cta:hover{background:var(--accent)}
   .hero-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
   .hero-badges span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);padding:6px 13px;border-radius:999px;font-size:13px}
@@ -70,162 +70,162 @@
   .promo p{color:var(--muted);font-size:14px;margin-bottom:10px}
   .promo button{background:none;border:0;color:var(--link);font-size:14px;padding:0}
   .promo button:hover{color:var(--link-hover);text-decoration:underline}
-  .promo .big{font-size:34px;font-weight:800;color:var(--red)}
+  .promo .big{font-size:34px;font-weight:800;color:var(--orange)}
   .promo .big small{font-size:15px;color:var(--muted);font-weight:500}
 
   .layout{display:grid;grid-template-columns:238px 1fr;gap:20px;align-items:start}
   aside.filters{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);position:sticky;top:118px}
   aside.filters h2{font-size:17px;margin-bottom:4px}
-  .filter-group{padding:14px 0;border-top:1px solid #eee}
+  .filter-group{padding:14px 0;border-top:1px solid #ffffff}
   .filter-group:first-of-type{border-top:0}
   .filter-group h4{font-size:14px;margin-bottom:9px}
   .cat-list{display:flex;flex-direction:column;gap:3px}
   .cat-list button{background:none;border:0;text-align:left;padding:6px 9px;border-radius:6px;font-size:14px;color:var(--ink);display:flex;justify-content:space-between}
-  .cat-list button:hover{background:#f7fafa}
-  .cat-list button.active{background:#fef8f2;color:var(--link-hover);font-weight:700;box-shadow:inset 0 0 0 1px #f5c48a}
+  .cat-list button:hover{background:#f3f4f6}
+  .cat-list button.active{background:#f3f4f6;color:var(--link-hover);font-weight:700;box-shadow:inset 0 0 0 1px #f97316}
   .cat-list .n{color:var(--muted);font-size:12px}
   .size-row{display:flex;flex-wrap:wrap;gap:7px}
-  .size-chip{border:1px solid var(--border);background:#fff;border-radius:7px;min-width:42px;padding:7px 10px;font-weight:600;font-size:13px;box-shadow:0 1px 2px rgba(15,17,17,.08)}
-  .size-chip:hover{background:#f7fafa}
-  .size-chip.active{background:var(--nav2);color:#fff;border-color:var(--nav2)}
+  .size-chip{border:1px solid var(--border);background:#ffffff;border-radius:7px;min-width:42px;padding:7px 10px;font-weight:600;font-size:13px;box-shadow:0 1px 2px rgba(17,17,17,.08)}
+  .size-chip:hover{background:#f3f4f6}
+  .size-chip.active{background:var(--nav2);color:#ffffff;border-color:var(--nav2)}
   input[type=range]{width:100%;accent-color:var(--accent)}
   .price-label{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:5px}
   .price-label b{color:var(--ink)}
   .check{display:flex;gap:8px;align-items:center;font-size:14px;padding:4px 0;cursor:pointer}
   .check input{width:17px;height:17px;accent-color:var(--accent)}
-  .clear-btn{width:100%;margin-top:14px;background:#fff;border:1px solid var(--border);border-radius:999px;padding:9px;font-weight:600;box-shadow:0 1px 3px rgba(15,17,17,.1)}
-  .clear-btn:hover{background:#f7fafa}
+  .clear-btn{width:100%;margin-top:14px;background:#ffffff;border:1px solid var(--border);border-radius:999px;padding:9px;font-weight:600;box-shadow:0 1px 3px rgba(17,17,17,.1)}
+  .clear-btn:hover{background:#f3f4f6}
 
   .results-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--card);border-radius:var(--radius);padding:12px 16px;box-shadow:var(--shadow);margin-bottom:16px}
   .results-head .count-text{font-size:14px}
   .results-head .count-text b{color:var(--link-hover)}
   .results-head .spacer{flex:1}
   .sort-label{font-size:13px;color:var(--muted)}
-  select.sort{background:#f0f2f2;border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:14px;box-shadow:0 1px 3px rgba(15,17,17,.1);cursor:pointer}
-  .chip-filter{background:#fef8f2;border:1px solid #f5c48a;color:#7a3b06;border-radius:999px;padding:4px 6px 4px 12px;font-size:13px;display:inline-flex;gap:7px;align-items:center}
-  .chip-filter button{border:0;background:none;font-size:15px;line-height:1;color:#7a3b06}
+  select.sort{background:#ffffff;border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:14px;box-shadow:0 1px 3px rgba(17,17,17,.1);cursor:pointer}
+  .chip-filter{background:#f3f4f6;border:1px solid #f97316;color:#8a5a33;border-radius:999px;padding:4px 6px 4px 12px;font-size:13px;display:inline-flex;gap:7px;align-items:center}
+  .chip-filter button{border:0;background:none;font-size:15px;line-height:1;color:#8a5a33}
 
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(242px,1fr));gap:16px}
   .card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .16s ease,box-shadow .16s ease}
-  .card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(15,17,17,.2)}
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(17,17,17,.2)}
   .card-art{position:relative;aspect-ratio:4/3.4;display:grid;place-items:center}
   .card-art svg{width:72%;height:88%}
-  .badge{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:4px 9px;border-radius:4px}
-  .badge.new{background:var(--green)}
-  .badge.hot{background:#e77600}
-  .fav-btn{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:rgba(255,255,255,.94);font-size:19px;color:#888;display:grid;place-items:center;box-shadow:var(--shadow)}
-  .fav-btn:hover{color:var(--red);transform:scale(1.08)}
-  .fav-btn.on{color:var(--red)}
+  .badge{position:absolute;top:10px;left:10px;background:var(--orange);color:#ffffff;font-size:12px;font-weight:700;padding:4px 9px;border-radius:4px}
+  .badge.new{background:var(--grey)}
+  .badge.hot{background:#8a5a33}
+  .fav-btn{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:rgba(255,255,255,.94);font-size:19px;color:#6b7280;display:grid;place-items:center;box-shadow:var(--shadow)}
+  .fav-btn:hover{color:var(--orange);transform:scale(1.08)}
+  .fav-btn.on{color:var(--orange)}
   .card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
   .card-cat{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);font-weight:700}
   .card-name{font-size:16px;font-weight:600;line-height:1.3}
-  .stars{color:#e77600;font-size:14px;letter-spacing:1px}
+  .stars{color:#8a5a33;font-size:14px;letter-spacing:1px}
   .stars .votes{color:var(--link);font-size:13px;letter-spacing:0}
   .price-row{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
   .price{font-size:25px;font-weight:700}
   .price sup{font-size:13px}
   .old-price{color:var(--muted);text-decoration:line-through;font-size:14px}
   .ship{font-size:13px;color:var(--muted)}
-  .ship b{color:var(--green)}
+  .ship b{color:var(--grey)}
   .card-sizes{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
-  .card-sizes button{border:1px solid var(--border);background:#fff;border-radius:6px;padding:4px 9px;font-size:12px;font-weight:600}
-  .card-sizes button.active{background:var(--nav2);color:#fff;border-color:var(--nav2)}
+  .card-sizes button{border:1px solid var(--border);background:#ffffff;border-radius:6px;padding:4px 9px;font-size:12px;font-weight:600}
+  .card-sizes button.active{background:var(--nav2);color:#ffffff;border-color:var(--nav2)}
   .card-actions{margin-top:auto;padding-top:10px;display:flex;gap:8px}
-  .add-btn{flex:1;background:#ffd814;border:1px solid #fcd200;border-radius:999px;padding:10px;font-weight:700;font-size:14px;box-shadow:0 1px 3px rgba(15,17,17,.12)}
-  .add-btn:hover{background:#f7ca00}
-  .buy-btn{background:#ffa41c;border:1px solid #ff8f00;border-radius:999px;padding:10px 14px;font-weight:700;font-size:14px}
-  .buy-btn:hover{background:#fa8900}
+  .add-btn{flex:1;background:#6b7280;border:1px solid #6b7280;border-radius:999px;padding:10px;font-weight:700;font-size:14px;box-shadow:0 1px 3px rgba(17,17,17,.12)}
+  .add-btn:hover{background:#6b7280}
+  .buy-btn{background:#f97316;border:1px solid #f97316;border-radius:999px;padding:10px 14px;font-weight:700;font-size:14px}
+  .buy-btn:hover{background:#f97316}
 
   .empty{background:var(--card);border-radius:var(--radius);padding:56px 24px;text-align:center;box-shadow:var(--shadow)}
   .empty .icon{font-size:52px;margin-bottom:10px}
   .empty h3{font-size:20px;margin-bottom:6px}
   .empty p{color:var(--muted);margin-bottom:16px}
-  .empty button{background:#ffd814;border:1px solid #fcd200;border-radius:999px;padding:10px 24px;font-weight:700}
+  .empty button{background:#6b7280;border:1px solid #6b7280;border-radius:999px;padding:10px 24px;font-weight:700}
 
   /* ---------- Drawer / modal / toast ---------- */
-  .overlay{position:fixed;inset:0;background:rgba(15,17,17,.55);opacity:0;pointer-events:none;transition:opacity .22s;z-index:80}
+  .overlay{position:fixed;inset:0;background:rgba(17,17,17,.55);opacity:0;pointer-events:none;transition:opacity .22s;z-index:80}
   .overlay.show{opacity:1;pointer-events:auto}
-  .drawer{position:fixed;top:0;right:0;height:100dvh;width:min(420px,94vw);background:#fff;z-index:90;transform:translateX(105%);transition:transform .26s ease;display:flex;flex-direction:column;box-shadow:var(--shadow-lg)}
+  .drawer{position:fixed;top:0;right:0;height:100dvh;width:min(420px,94vw);background:#ffffff;z-index:90;transform:translateX(105%);transition:transform .26s ease;display:flex;flex-direction:column;box-shadow:var(--shadow-lg)}
   .drawer.show{transform:translateX(0)}
-  .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid #eee}
+  .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid #ffffff}
   .drawer-head h2{font-size:20px}
-  .icon-btn{border:0;background:#f0f2f2;width:36px;height:36px;border-radius:50%;font-size:17px}
-  .icon-btn:hover{background:#e3e6e6}
-  .free-ship{padding:14px 20px;background:#f7fafa;border-bottom:1px solid #eee;font-size:13px}
-  .free-ship .bar{height:8px;background:#e3e6e6;border-radius:999px;margin-top:8px;overflow:hidden}
-  .free-ship .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green),#2bb673);border-radius:999px;transition:width .3s}
+  .icon-btn{border:0;background:#ffffff;width:36px;height:36px;border-radius:50%;font-size:17px}
+  .icon-btn:hover{background:#f3f4f6}
+  .free-ship{padding:14px 20px;background:#f3f4f6;border-bottom:1px solid #ffffff;font-size:13px}
+  .free-ship .bar{height:8px;background:#f3f4f6;border-radius:999px;margin-top:8px;overflow:hidden}
+  .free-ship .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--grey),#6b7280);border-radius:999px;transition:width .3s}
   .drawer-items{flex:1;overflow-y:auto;padding:8px 20px}
-  .cart-item{display:flex;gap:13px;padding:15px 0;border-bottom:1px solid #eee}
+  .cart-item{display:flex;gap:13px;padding:15px 0;border-bottom:1px solid #ffffff}
   .cart-thumb{width:74px;height:84px;border-radius:8px;display:grid;place-items:center;flex-shrink:0}
   .cart-thumb svg{width:82%;height:88%}
   .cart-info{flex:1;min-width:0}
   .cart-info h4{font-size:14px;line-height:1.3}
   .cart-info .meta{font-size:12px;color:var(--muted);margin:3px 0 8px}
   .qty-row{display:flex;align-items:center;gap:10px}
-  .qty{display:inline-flex;align-items:center;border:1px solid var(--border);border-radius:999px;overflow:hidden;background:#f0f2f2}
+  .qty{display:inline-flex;align-items:center;border:1px solid var(--border);border-radius:999px;overflow:hidden;background:#ffffff}
   .qty button{border:0;background:none;width:30px;height:30px;font-size:16px;font-weight:700}
-  .qty button:hover{background:#e3e6e6}
+  .qty button:hover{background:#f3f4f6}
   .qty span{min-width:26px;text-align:center;font-weight:700;font-size:14px}
   .remove-btn{border:0;background:none;color:var(--link);font-size:13px}
   .remove-btn:hover{color:var(--link-hover);text-decoration:underline}
   .cart-line-price{font-weight:800;font-size:16px;white-space:nowrap}
-  .drawer-foot{padding:18px 20px;border-top:1px solid #eee;background:#fff}
+  .drawer-foot{padding:18px 20px;border-top:1px solid #ffffff;background:#ffffff}
   .totals{font-size:14px;display:flex;flex-direction:column;gap:5px;margin-bottom:14px}
   .totals div{display:flex;justify-content:space-between}
-  .totals .grand{font-size:18px;font-weight:800;border-top:1px solid #eee;padding-top:9px;margin-top:4px}
-  .totals .free{color:var(--green);font-weight:700}
-  .checkout-btn{width:100%;background:#ffd814;border:1px solid #fcd200;border-radius:999px;padding:13px;font-size:16px;font-weight:800;box-shadow:var(--shadow)}
-  .checkout-btn:hover{background:#f7ca00}
+  .totals .grand{font-size:18px;font-weight:800;border-top:1px solid #ffffff;padding-top:9px;margin-top:4px}
+  .totals .free{color:var(--grey);font-weight:700}
+  .checkout-btn{width:100%;background:#6b7280;border:1px solid #6b7280;border-radius:999px;padding:13px;font-size:16px;font-weight:800;box-shadow:var(--shadow)}
+  .checkout-btn:hover{background:#6b7280}
   .checkout-btn:disabled{opacity:.5;cursor:not-allowed}
   .drawer-empty{text-align:center;padding:60px 20px;color:var(--muted)}
   .drawer-empty .icon{font-size:52px;margin-bottom:10px}
 
   .modal-wrap{position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:18px}
   .modal-wrap.show{display:grid}
-  .modal{background:#fff;border-radius:14px;width:min(520px,100%);max-height:92dvh;overflow-y:auto;box-shadow:var(--shadow-lg);animation:pop .2s ease}
+  .modal{background:#ffffff;border-radius:14px;width:min(520px,100%);max-height:92dvh;overflow-y:auto;box-shadow:var(--shadow-lg);animation:pop .2s ease}
   @keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
-  .modal-head{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid #eee;background:#f7fafa;border-radius:14px 14px 0 0}
+  .modal-head{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid #ffffff;background:#f3f4f6;border-radius:14px 14px 0 0}
   .modal-head h2{font-size:19px}
   .modal-body{padding:20px 22px}
-  .order-line{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:7px 0;border-bottom:1px dashed #eee}
+  .order-line{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:7px 0;border-bottom:1px dashed #ffffff}
   .order-line .muted{color:var(--muted);font-size:12px}
-  .demo-note{background:#fef8f2;border:1px solid #f5c48a;border-radius:9px;padding:12px 14px;font-size:13px;color:#7a3b06;margin:16px 0}
+  .demo-note{background:#f3f4f6;border:1px solid #f97316;border-radius:9px;padding:12px 14px;font-size:13px;color:#8a5a33;margin:16px 0}
   .pay-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 4px}
-  .pay-opt{border:1.5px solid var(--border);border-radius:10px;padding:13px;text-align:left;background:#fff;font-size:14px}
+  .pay-opt{border:1.5px solid var(--border);border-radius:10px;padding:13px;text-align:left;background:#ffffff;font-size:14px}
   .pay-opt b{display:block;margin-bottom:2px}
   .pay-opt small{color:var(--muted)}
-  .pay-opt.active{border-color:var(--accent);background:#fef8f2;box-shadow:0 0 0 2px #fbd9ae}
+  .pay-opt.active{border-color:var(--accent);background:#f3f4f6;box-shadow:0 0 0 2px #f3f4f6}
   .success{text-align:center;padding:14px 0 6px}
-  .success .check{width:78px;height:78px;margin:0 auto 16px;border-radius:50%;background:#e6f4f1;color:var(--green);display:grid;place-items:center;font-size:40px}
+  .success .check{width:78px;height:78px;margin:0 auto 16px;border-radius:50%;background:#f3f4f6;color:var(--grey);display:grid;place-items:center;font-size:40px}
   .success h3{font-size:22px;margin-bottom:8px}
   .success p{color:var(--muted);margin-bottom:6px}
   .success .order-no{font-weight:800;color:var(--ink)}
   .modal-foot{padding:0 22px 22px;display:flex;gap:10px}
-  .btn-primary{flex:1;background:#ffd814;border:1px solid #fcd200;border-radius:999px;padding:12px;font-weight:800;font-size:15px}
-  .btn-primary:hover{background:#f7ca00}
-  .btn-ghost{background:#fff;border:1px solid var(--border);border-radius:999px;padding:12px 20px;font-weight:600}
-  .btn-ghost:hover{background:#f7fafa}
+  .btn-primary{flex:1;background:#6b7280;border:1px solid #6b7280;border-radius:999px;padding:12px;font-weight:800;font-size:15px}
+  .btn-primary:hover{background:#6b7280}
+  .btn-ghost{background:#ffffff;border:1px solid var(--border);border-radius:999px;padding:12px 20px;font-weight:600}
+  .btn-ghost:hover{background:#f3f4f6}
 
-  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:var(--nav);color:#fff;padding:13px 22px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:var(--shadow-lg);z-index:120;transition:transform .28s ease;max-width:92vw;text-align:center}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:var(--nav);color:#ffffff;padding:13px 22px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:var(--shadow-lg);z-index:120;transition:transform .28s ease;max-width:92vw;text-align:center}
   .toast.show{transform:translate(-50%,0)}
   .toast b{color:var(--accent2)}
 
-  footer{background:var(--nav2);color:#ddd;margin-top:10px}
+  footer{background:var(--nav2);color:#f3f4f6;margin-top:10px}
   .foot-grid{max-width:1280px;margin:0 auto;padding:40px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
-  footer h4{color:#fff;margin-bottom:11px;font-size:15px}
-  footer button{display:block;background:none;border:0;color:#ddd;font-size:14px;padding:3px 0;text-align:left}
-  footer button:hover{text-decoration:underline;color:#fff}
-  footer p{font-size:13px;color:#bbb}
-  .foot-bottom{background:var(--nav);text-align:center;padding:18px;font-size:13px;color:#ccc}
-  .back-top{width:100%;background:#37475a;color:#fff;border:0;padding:14px;font-size:14px}
-  .back-top:hover{background:#485769}
+  footer h4{color:#ffffff;margin-bottom:11px;font-size:15px}
+  footer button{display:block;background:none;border:0;color:#f3f4f6;font-size:14px;padding:3px 0;text-align:left}
+  footer button:hover{text-decoration:underline;color:#ffffff}
+  footer p{font-size:13px;color:#f3f4f6}
+  .foot-bottom{background:var(--nav);text-align:center;padding:18px;font-size:13px;color:#f3f4f6}
+  .back-top{width:100%;background:#111111;color:#ffffff;border:0;padding:14px;font-size:14px}
+  .back-top:hover{background:#6b7280}
 
   .mobile-filter-btn{display:none}
   @media (max-width:900px){
     .layout{grid-template-columns:1fr}
     aside.filters{display:none;position:static}
     aside.filters.open{display:block}
-    .mobile-filter-btn{display:inline-block;background:#fff;border:1px solid var(--border);border-radius:999px;padding:8px 16px;font-weight:700;box-shadow:0 1px 3px rgba(15,17,17,.1)}
+    .mobile-filter-btn{display:inline-block;background:#ffffff;border:1px solid var(--border);border-radius:999px;padding:8px 16px;font-weight:700;box-shadow:0 1px 3px rgba(17,17,17,.1)}
     .deliver{display:none}
     .hero-art{opacity:.35}
     .grid{grid-template-columns:repeat(auto-fill,minmax(165px,1fr))}
@@ -234,31 +234,31 @@
 </style>
 
 <style id="vestia-fix">
-:root{--nav:#111111;--nav2:#2b2b2b;--accent:#e67e22;--accent2:#f39c4a;--bg:#e8e8e8;--card:#ffffff;--ink:#161616;--muted:#5f5f5f;--link:#8a5a33;--link-hover:#d35400;--green:#3d7a4a;--red:#b03a2e;--border:#cfcfcf}
+:root{--nav:#111111;--nav2:#111111;--accent:#f97316;--accent2:#f97316;--bg:#f3f4f6;--card:#ffffff;--ink:#111111;--muted:#6b7280;--link:#8a5a33;--link-hover:#8a5a33;--grey:#6b7280;--orange:#8a5a33;--border:#f3f4f6}
 *{min-width:0}html,body{width:100%;max-width:100%;overflow-x:hidden}
 header.top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:12px 16px}
 .logo{padding:0}.deliver{display:none}
 .searchbar{width:100%;min-width:0}
 .head-actions{display:flex;align-items:center;gap:8px;margin:0;flex-wrap:nowrap}
-.head-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 11px;border:1px solid #444;border-radius:10px;background:#222;white-space:nowrap}
+.head-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 11px;border:1px solid #111111;border-radius:10px;background:#111111;white-space:nowrap}
 .head-btn b{display:inline;font-size:14px}.head-btn .lbl{display:inline}
-.head-btn .count{position:static;flex:0 0 auto;margin-left:2px;background:var(--accent);color:#fff;min-width:22px;height:22px}
-.lang-switch{display:inline-flex;align-items:center;gap:6px;background:#222;border:1px solid #444;border-radius:10px;padding:6px 8px;color:#fff;font-size:13px;font-weight:700}
-.lang-switch select{background:#fff;color:#111;border:0;border-radius:7px;padding:6px;font-weight:700}
-nav.sub{background:#333}
-.hero{background:linear-gradient(110deg,#111 0%,#333 55%,#6b4a2f 100%)}
+.head-btn .count{position:static;flex:0 0 auto;margin-left:2px;background:var(--accent);color:#ffffff;min-width:22px;height:22px}
+.lang-switch{display:inline-flex;align-items:center;gap:6px;background:#111111;border:1px solid #111111;border-radius:10px;padding:6px 8px;color:#ffffff;font-size:13px;font-weight:700}
+.lang-switch select{background:#ffffff;color:#111111;border:0;border-radius:7px;padding:6px;font-weight:700}
+nav.sub{background:#111111}
+.hero{background:linear-gradient(110deg,#111111 0%,#111111 55%,#8a5a33 100%)}
 .hero h1 em{color:var(--accent2)}
-.hero .cta,.add-btn,.checkout-btn,.btn-primary,.empty button{background:#8a5a33!important;border-color:#6f4525!important;color:#fff!important}
-.hero .cta:hover,.add-btn:hover,.checkout-btn:hover,.btn-primary:hover{background:#744a29!important}
-.buy-btn{background:var(--accent)!important;border-color:#c96a12!important;color:#fff!important}
-.searchbar button{background:var(--accent);color:#fff}.searchbar button:hover{background:#d35400}
+.hero .cta,.add-btn,.checkout-btn,.btn-primary,.empty button{background:#8a5a33!important;border-color:#8a5a33!important;color:#ffffff!important}
+.hero .cta:hover,.add-btn:hover,.checkout-btn:hover,.btn-primary:hover{background:#8a5a33!important}
+.buy-btn{background:var(--accent)!important;border-color:#8a5a33!important;color:#ffffff!important}
+.searchbar button{background:var(--accent);color:#ffffff}.searchbar button:hover{background:#8a5a33}
 .promo-row{margin:18px 0}
 .results-head{gap:10px}.results-head .count-text{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
 #activeChips{display:inline-flex;gap:6px;flex-wrap:wrap;align-items:center}
 .card-actions{flex-wrap:wrap}.add-btn{flex:1 1 150px}.buy-btn{flex:1 1 110px}
-.badge{background:var(--accent)}.badge.hot{background:#8a5a33}.badge.new{background:#555}
+.badge{background:var(--accent)}.badge.hot{background:#8a5a33}.badge.new{background:#6b7280}
 .stars{color:var(--accent)}
-footer{background:#222}.foot-bottom{background:#111}.back-top{background:#444}
+footer{background:#111111}.foot-bottom{background:#111111}.back-top{background:#111111}
 @media(max-width:900px){
  header.top{grid-template-columns:1fr auto;grid-template-areas:"logo actions" "search search";padding:12px}
  .logo{grid-area:logo}.head-actions{grid-area:actions}.searchbar{grid-area:search;flex:none}
@@ -276,6 +276,50 @@ footer{background:#222}.foot-bottom{background:#111}.back-top{background:#444}
 }
 @media(max-width:360px){.grid{grid-template-columns:1fr}.head-btn b{display:none}}
 </style>
+
+<style id="vestia-palette-header-final">
+:root{--nav:#111111;--nav2:#111111;--accent:#f97316;--accent2:#f97316;--bg:#f3f4f6;--card:#ffffff;--ink:#111111;--muted:#6b7280;--link:#8a5a33;--link-hover:#f97316;--green:#f97316;--red:#f97316;--border:#6b7280}
+.hero{background:linear-gradient(110deg,#111111 0%,#6b7280 58%,#8a5a33 100%)}
+.hero .cta,.add-btn,.checkout-btn,.btn-primary,.empty button{background:#8a5a33!important;border-color:#8a5a33!important;color:#ffffff!important}
+.hero .cta:hover,.add-btn:hover,.checkout-btn:hover,.btn-primary:hover,.empty button:hover{background:#111111!important;border-color:#111111!important}
+.buy-btn,.searchbar button{background:#f97316!important;border-color:#f97316!important;color:#ffffff!important}
+.free-ship .bar i{background:#f97316!important}
+.totals .free,.ship b,.success .check{color:#f97316!important}
+.success .check{background:#f3f4f6!important}
+.head-btn .count{display:inline-grid!important;position:static!important;flex:0 0 auto;margin-left:6px;background:#f97316!important;color:#ffffff!important;min-width:22px;height:22px;padding:0 6px;border-radius:999px;place-items:center}
+@media(max-width:640px){
+ header.top{display:flex!important;flex-wrap:wrap!important;gap:8px!important;padding:10px 12px!important}
+ .logo{order:1;flex:1 1 auto;font-size:22px!important}
+ .head-actions{order:2;flex:1 1 100%;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto!important;gap:6px!important;width:100%;margin:0!important}
+ .searchbar{order:3;flex:1 1 100%;width:100%}
+ .head-btn{min-width:0!important;width:100%;justify-content:center!important;gap:5px!important;padding:8px 6px!important;white-space:nowrap!important;overflow:visible!important}
+ .head-btn .lbl{display:none!important}
+ .head-btn b,.head-btn b.lbl{display:inline!important;font-size:13px!important;white-space:nowrap!important}
+ .cart-icon{font-size:19px!important}
+ .lang-switch{min-width:0;padding:5px!important}
+ .lang-switch span{display:none!important}
+ .lang-switch select{max-width:82px;padding:6px 4px!important;font-size:12px}
+}
+</style>
+<!-- vestia-cache-bust:2026-12-27-palette-header-v2 -->
+
+<style id="vestia-responsive-all-final">
+nav.sub{display:flex!important;flex-wrap:wrap!important;gap:8px!important;padding:10px 14px!important;overflow:visible!important;background:#111111!important}
+nav.sub button{flex:0 1 auto!important;white-space:nowrap!important;padding:8px 14px!important;border:1px solid #6b7280!important;border-radius:999px!important;background:#111111!important;color:#ffffff!important;line-height:1.2}
+nav.sub button:hover{border-color:#f97316!important;color:#ffffff!important}
+nav.sub button.active{background:#8a5a33!important;border-color:#8a5a33!important;color:#ffffff!important}
+*{min-width:0}
+img,svg{max-width:100%}
+.wrap,.hero-inner,.foot-grid{width:100%}
+@media(max-width:640px){
+ nav.sub{gap:6px!important;padding:9px 10px!important}
+ nav.sub button{padding:7px 11px!important;font-size:13px!important}
+}
+@media(max-width:400px){
+ nav.sub button{flex:1 1 calc(33.333% - 6px)!important;text-align:center;padding:7px 4px!important;font-size:12.5px!important}
+}
+</style>
+<!-- vestia-cache-bust:2026-12-27-responsive-all-v3 -->
 </head>
 <body>
 
@@ -314,9 +358,9 @@ footer{background:#222}.foot-bottom{background:#111}.back-top{background:#444}
   </div>
   <svg class="hero-art" viewBox="0 0 520 360" aria-hidden="true">
     <defs>
-      <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#febd69"/><stop offset="1" stop-color="#f08804"/></linearGradient>
-      <linearGradient id="hg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3d8"/><stop offset="1" stop-color="#0e6b6e"/></linearGradient>
-      <linearGradient id="hg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4a7c3"/><stop offset="1" stop-color="#c2185b"/></linearGradient>
+      <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#8a5a33"/></linearGradient>
+      <linearGradient id="hg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b7280"/><stop offset="1" stop-color="#111111"/></linearGradient>
+      <linearGradient id="hg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#8a5a33"/></linearGradient>
     </defs>
     <circle cx="400" cy="90" r="120" fill="rgba(255,255,255,.08)"/>
     <circle cx="120" cy="300" r="90" fill="rgba(255,255,255,.07)"/>
@@ -479,24 +523,24 @@ footer{background:#222}.foot-bottom{background:#111}.back-top{background:#444}
    Las imágenes son ilustraciones SVG generadas aquí mismo
    (sin enlaces externos): cada prenda tiene su forma y colores. */
 const PRODUCTS = [
-  { id:1,  name:"Camiseta básica de algodón orgánico", cat:"Camisetas", type:"tee",    price:12.99, old:19.99, rating:4.7, votes:2841, sizes:["XS","S","M","L","XL"], colors:["#4a90d9","#2c5f8a"], bg:["#eaf3fb","#cfe4f7"], badge:"hot",  desc:"algodón suave cuello redondo blanca negra azul" },
-  { id:2,  name:"Camiseta gráfica atardecer retro",    cat:"Camisetas", type:"tee",    price:16.50, old:24.00, rating:4.5, votes:1193, sizes:["S","M","L","XL"],     colors:["#f2a65a","#d96c33"], bg:["#fdf1e3","#fbe0c3"], badge:"",     desc:"estampado vintage verano naranja" },
-  { id:3,  name:"Polo piqué clásico manga corta",      cat:"Camisetas", type:"polo",   price:21.99, old:32.99, rating:4.6, votes:864,  sizes:["S","M","L","XL"],     colors:["#2e7d6b","#1c5245"], bg:["#e6f4f1","#c9e8e0"], badge:"",     desc:"polo formal oficina verde" },
-  { id:4,  name:"Sudadera con capucha y bolsillo",     cat:"Sudaderas", type:"hoodie", price:29.99, old:44.99, rating:4.8, votes:3920, sizes:["XS","S","M","L","XL"], colors:["#5b5bd6","#3a3a8f"], bg:["#ececff","#d3d3f7"], badge:"hot",  desc:"hoodie felpa invierno morada azul" },
-  { id:5,  name:"Sudadera cuello redondo oversize",    cat:"Sudaderas", type:"sweater",price:26.99, old:38.00, rating:4.6, votes:1510, sizes:["S","M","L"],          colors:["#e8b4b8","#c97e88"], bg:["#fbeeef","#f6d7da"], badge:"new",  desc:"oversize rosa suave otoño" },
-  { id:6,  name:"Suéter de punto trenzado",            cat:"Sudaderas", type:"sweater",price:34.99, old:49.99, rating:4.7, votes:733,  sizes:["S","M","L","XL"],     colors:["#c98f4e","#9a6a33"], bg:["#faf0e0","#f0ddba"], badge:"",     desc:"lana invierno marrón camel tejido" },
-  { id:7,  name:"Jean slim fit lavado oscuro",         cat:"Pantalones",type:"pants",  price:32.99, old:45.00, rating:4.6, votes:2214, sizes:["S","M","L","XL"],     colors:["#33527a","#1f3552"], bg:["#e8eef6","#ccd9ec"], badge:"",     desc:"denim vaquero azul oscuro" },
-  { id:8,  name:"Pantalón chino de vestir",            cat:"Pantalones",type:"pants",  price:27.50, old:39.99, rating:4.4, votes:642,  sizes:["S","M","L","XL"],     colors:["#b8a888","#8f8163"], bg:["#f5f1e6","#e8dfc9"], badge:"",     desc:"chino beige oficina formal" },
-  { id:9,  name:"Short de mezclilla tiro alto",        cat:"Pantalones",type:"shorts", price:18.99, old:27.99, rating:4.5, votes:987,  sizes:["XS","S","M","L"],     colors:["#7aa7d9","#4a7ab5"], bg:["#eaf3fb","#d2e5f8"], badge:"new",  desc:"short verano denim claro" },
-  { id:10, name:"Vestido floral midi de verano",       cat:"Vestidos",  type:"dress",  price:36.99, old:54.99, rating:4.9, votes:3105, sizes:["XS","S","M","L"],     colors:["#e75480","#b8325f"], bg:["#fdeef4","#fad3e2"], badge:"hot",  desc:"flores rosa fiesta verano midi" },
-  { id:11, name:"Vestido negro elegante de noche",     cat:"Vestidos",  type:"dress",  price:49.99, old:79.99, rating:4.8, votes:1204, sizes:["XS","S","M","L"],     colors:["#3a3a44","#17171d"], bg:["#ececf1","#d4d4de"], badge:"",     desc:"negro fiesta noche elegante" },
-  { id:12, name:"Vestido camisero a rayas",            cat:"Vestidos",  type:"dress",  price:31.99, old:42.00, rating:4.4, votes:518,  sizes:["S","M","L","XL"],     colors:["#3f9db5","#26707f"], bg:["#e6f5f8","#c6e7ee"], badge:"",     desc:"rayas azul camisa diario" },
-  { id:13, name:"Chaqueta de mezclilla clásica",       cat:"Chaquetas", type:"jacket", price:44.99, old:69.99, rating:4.8, votes:2677, sizes:["S","M","L","XL"],     colors:["#46689c","#2c4a73"], bg:["#e9eff8","#cddcf0"], badge:"hot",  desc:"denim jean jacket azul" },
-  { id:14, name:"Chaqueta impermeable con capucha",    cat:"Chaquetas", type:"jacket", price:39.99, old:59.99, rating:4.6, votes:1430, sizes:["S","M","L","XL"],     colors:["#f2c230","#d19a12"], bg:["#fdf6dd","#f9e8ab"], badge:"",     desc:"lluvia amarillo cortavientos" },
-  { id:15, name:"Abrigo largo de paño",                cat:"Chaquetas", type:"coat",   price:69.99, old:99.99, rating:4.7, votes:456,  sizes:["S","M","L"],          colors:["#8a5a44","#5f3c2b"], bg:["#f6ede7","#ead5c6"], badge:"new",  desc:"invierno marrón largo elegante" },
-  { id:16, name:"Falda plisada satinada",              cat:"Vestidos",  type:"skirt",  price:23.99, old:34.99, rating:4.5, votes:829,  sizes:["XS","S","M","L"],     colors:["#9b7ed9","#7153b8"], bg:["#f0eafc","#ddd0f7"], badge:"",     desc:"falda morada satén pliegues" },
-  { id:17, name:"Camiseta sin mangas deportiva",       cat:"Camisetas", type:"tank",   price:11.99, old:16.99, rating:4.3, votes:1750, sizes:["XS","S","M","L","XL"], colors:["#3bb273","#24804f"], bg:["#e6f5ec","#c6ead4"], badge:"",     desc:"deporte gym verde tirantes" },
-  { id:18, name:"Pantalón deportivo jogger",           cat:"Pantalones",type:"pants",  price:24.99, old:34.99, rating:4.6, votes:1988, sizes:["S","M","L","XL"],     colors:["#555b66","#33383f"], bg:["#eef0f2","#d8dce1"], badge:"",     desc:"jogger gris deporte cómodo" }
+  { id:1,  name:"Camiseta básica de algodón orgánico", cat:"Camisetas", type:"tee",    price:12.99, old:19.99, rating:4.7, votes:2841, sizes:["XS","S","M","L","XL"], colors:["#6b7280","#6b7280"], bg:["#f3f4f6","#f3f4f6"], badge:"hot",  desc:"algodón suave cuello redondo blanca negra gris" },
+  { id:2,  name:"Camiseta gráfica atardecer retro",    cat:"Camisetas", type:"tee",    price:16.50, old:24.00, rating:4.5, votes:1193, sizes:["S","M","L","XL"],     colors:["#f97316","#f97316"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"estampado vintage verano naranja" },
+  { id:3,  name:"Polo piqué clásico manga corta",      cat:"Camisetas", type:"polo",   price:21.99, old:32.99, rating:4.6, votes:864,  sizes:["S","M","L","XL"],     colors:["#6b7280","#111111"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"polo formal oficina gris" },
+  { id:4,  name:"Sudadera con capucha y bolsillo",     cat:"Sudaderas", type:"hoodie", price:29.99, old:44.99, rating:4.8, votes:3920, sizes:["XS","S","M","L","XL"], colors:["#6b7280","#6b7280"], bg:["#f3f4f6","#f3f4f6"], badge:"hot",  desc:"hoodie felpa invierno gris gris" },
+  { id:5,  name:"Sudadera cuello redondo oversize",    cat:"Sudaderas", type:"sweater",price:26.99, old:38.00, rating:4.6, votes:1510, sizes:["S","M","L"],          colors:["#f97316","#f97316"], bg:["#f3f4f6","#f3f4f6"], badge:"new",  desc:"oversize naranja suave otoño" },
+  { id:6,  name:"Suéter de punto trenzado",            cat:"Sudaderas", type:"sweater",price:34.99, old:49.99, rating:4.7, votes:733,  sizes:["S","M","L","XL"],     colors:["#f97316","#8a5a33"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"lana invierno marrón camel tejido" },
+  { id:7,  name:"Jean slim fit lavado oscuro",         cat:"Pantalones",type:"pants",  price:32.99, old:45.00, rating:4.6, votes:2214, sizes:["S","M","L","XL"],     colors:["#6b7280","#111111"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"denim vaquero gris oscuro" },
+  { id:8,  name:"Pantalón chino de vestir",            cat:"Pantalones",type:"pants",  price:27.50, old:39.99, rating:4.4, votes:642,  sizes:["S","M","L","XL"],     colors:["#f97316","#8a5a33"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"chino beige oficina formal" },
+  { id:9,  name:"Short de mezclilla tiro alto",        cat:"Pantalones",type:"shorts", price:18.99, old:27.99, rating:4.5, votes:987,  sizes:["XS","S","M","L"],     colors:["#6b7280","#6b7280"], bg:["#f3f4f6","#f3f4f6"], badge:"new",  desc:"short verano denim claro" },
+  { id:10, name:"Vestido floral midi de verano",       cat:"Vestidos",  type:"dress",  price:36.99, old:54.99, rating:4.9, votes:3105, sizes:["XS","S","M","L"],     colors:["#f97316","#8a5a33"], bg:["#f3f4f6","#f3f4f6"], badge:"hot",  desc:"flores naranja fiesta verano midi" },
+  { id:11, name:"Vestido negro elegante de noche",     cat:"Vestidos",  type:"dress",  price:49.99, old:79.99, rating:4.8, votes:1204, sizes:["XS","S","M","L"],     colors:["#111111","#111111"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"negro fiesta noche elegante" },
+  { id:12, name:"Vestido camisero a rayas",            cat:"Vestidos",  type:"dress",  price:31.99, old:42.00, rating:4.4, votes:518,  sizes:["S","M","L","XL"],     colors:["#6b7280","#6b7280"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"rayas gris camisa diario" },
+  { id:13, name:"Chaqueta de mezclilla clásica",       cat:"Chaquetas", type:"jacket", price:44.99, old:69.99, rating:4.8, votes:2677, sizes:["S","M","L","XL"],     colors:["#6b7280","#111111"], bg:["#f3f4f6","#f3f4f6"], badge:"hot",  desc:"denim jean jacket gris" },
+  { id:14, name:"Chaqueta impermeable con capucha",    cat:"Chaquetas", type:"jacket", price:39.99, old:59.99, rating:4.6, votes:1430, sizes:["S","M","L","XL"],     colors:["#f97316","#8a5a33"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"lluvia naranja cortavientos" },
+  { id:15, name:"Abrigo largo de paño",                cat:"Chaquetas", type:"coat",   price:69.99, old:99.99, rating:4.7, votes:456,  sizes:["S","M","L"],          colors:["#8a5a33","#8a5a33"], bg:["#f3f4f6","#f3f4f6"], badge:"new",  desc:"invierno marrón largo elegante" },
+  { id:16, name:"Falda plisada satinada",              cat:"Vestidos",  type:"skirt",  price:23.99, old:34.99, rating:4.5, votes:829,  sizes:["XS","S","M","L"],     colors:["#6b7280","#6b7280"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"falda gris satén pliegues" },
+  { id:17, name:"Camiseta sin mangas deportiva",       cat:"Camisetas", type:"tank",   price:11.99, old:16.99, rating:4.3, votes:1750, sizes:["XS","S","M","L","XL"], colors:["#6b7280","#6b7280"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"deporte gym gris tirantes" },
+  { id:18, name:"Pantalón deportivo jogger",           cat:"Pantalones",type:"pants",  price:24.99, old:34.99, rating:4.6, votes:1988, sizes:["S","M","L","XL"],     colors:["#6b7280","#111111"], bg:["#f3f4f6","#f3f4f6"], badge:"",     desc:"jogger gris deporte cómodo" }
 ];
 
 const CATEGORIES = ["Todo", ...new Set(PRODUCTS.map(p => p.cat))];
@@ -547,7 +591,7 @@ function artSVG(p, uid){
     <defs><linearGradient id="${g}" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/>
     </linearGradient></defs>
-    <ellipse cx="100" cy="198" rx="62" ry="8" fill="rgba(15,17,17,.12)"/>
+    <ellipse cx="100" cy="198" rx="62" ry="8" fill="rgba(17,17,17,.12)"/>
     ${shapes[p.type] || shapes.tee}
   </svg>`;
 }
@@ -620,7 +664,7 @@ function renderGrid(){
         <div class="price-row">
           <span class="price"><sup>$</sup>${Math.floor(p.price)}<sup>${String(Math.round((p.price % 1) * 100)).padStart(2,"0")}</sup></span>
           <span class="old-price">${money(p.old)}</span>
-          <span style="color:var(--red);font-weight:700">−${discount(p)}%</span>
+          <span style="color:var(--orange);font-weight:700">−${discount(p)}%</span>
         </div>
         <div class="ship">${p.price >= FREE_SHIPPING_FROM ? "<b>Envío GRATIS</b>" : "Envío gratis desde $35"} · Devolución en 30 días</div>
         <div class="card-sizes" role="group" aria-label="Talla de ${escapeHtml(p.name)}">
@@ -736,7 +780,7 @@ function renderCart(){
   $("#cartTotals").innerHTML = `
     <div><span>Subtotal (${count} ${count === 1 ? "artículo" : "artículos"})</span><span>${money(subtotal)}</span></div>
     <div><span>Envío</span><span class="${ship === 0 && subtotal > 0 ? "free" : ""}">${subtotal === 0 ? "—" : ship === 0 ? "GRATIS" : money(ship)}</span></div>
-    ${savings > 0 ? `<div style="color:var(--green)"><span>Ahorras frente al precio normal</span><span>−${money(savings)}</span></div>` : ""}
+    ${savings > 0 ? `<div style="color:var(--grey)"><span>Ahorras frente al precio normal</span><span>−${money(savings)}</span></div>` : ""}
     <div class="grand"><span>Total</span><span>${money(subtotal + ship)}</span></div>`;
   $("#checkoutOpen").disabled = entries.length === 0;
 }
